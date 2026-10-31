@@ -1,0 +1,247 @@
+{
+  "checked": "2026-10-29",
+  "synthetic": true,
+  "cutoff": "2025-12-31",
+  "tables": [
+    "事實_客戶畫像",
+    "事實_試駕",
+    "事實_購車線索",
+    "事實_購車訂單",
+    "事實_車輛交付",
+    "度量值",
+    "維度_客戶",
+    "維度_日期",
+    "維度_渠道",
+    "維度_訂單號",
+    "維度_購車線索",
+    "維度_車型",
+    "維度_門店",
+    "輔助_比較客群",
+    "輔助_比較屬性",
+    "輔助_漏斗階段",
+    "輔助_需求標籤"
+  ],
+  "relationships": [
+    {
+      "from": "事實_試駕",
+      "to": "維度_客戶",
+      "fromColumn": "客戶編號",
+      "toColumn": "客戶編號"
+    },
+    {
+      "from": "事實_試駕",
+      "to": "維度_車型",
+      "fromColumn": "車型編號",
+      "toColumn": "車型編號"
+    },
+    {
+      "from": "事實_試駕",
+      "to": "維度_渠道",
+      "fromColumn": "獲客渠道編號",
+      "toColumn": "渠道編號"
+    },
+    {
+      "from": "事實_試駕",
+      "to": "維度_門店",
+      "fromColumn": "門店編號",
+      "toColumn": "門店編號"
+    },
+    {
+      "from": "事實_試駕",
+      "to": "維度_購車線索",
+      "fromColumn": "線索編號",
+      "toColumn": "線索編號"
+    },
+    {
+      "from": "事實_試駕",
+      "to": "維度_日期",
+      "fromColumn": "試駕日期",
+      "toColumn": "日期"
+    },
+    {
+      "from": "事實_購車線索",
+      "to": "維度_客戶",
+      "fromColumn": "客戶編號",
+      "toColumn": "客戶編號"
+    },
+    {
+      "from": "事實_購車線索",
+      "to": "維度_車型",
+      "fromColumn": "意向車型編號",
+      "toColumn": "車型編號"
+    },
+    {
+      "from": "事實_購車線索",
+      "to": "維度_渠道",
+      "fromColumn": "獲客渠道編號",
+      "toColumn": "渠道編號"
+    },
+    {
+      "from": "事實_購車線索",
+      "to": "維度_門店",
+      "fromColumn": "門店編號",
+      "toColumn": "門店編號"
+    },
+    {
+      "from": "事實_購車線索",
+      "to": "維度_購車線索",
+      "fromColumn": "線索編號",
+      "toColumn": "線索編號"
+    },
+    {
+      "from": "事實_購車線索",
+      "to": "維度_日期",
+      "fromColumn": "建立日期",
+      "toColumn": "日期"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_客戶",
+      "fromColumn": "客戶編號",
+      "toColumn": "客戶編號"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_車型",
+      "fromColumn": "車型編號",
+      "toColumn": "車型編號"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_渠道",
+      "fromColumn": "獲客渠道編號",
+      "toColumn": "渠道編號"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_門店",
+      "fromColumn": "門店編號",
+      "toColumn": "門店編號"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_購車線索",
+      "fromColumn": "線索編號",
+      "toColumn": "線索編號"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_訂單號",
+      "fromColumn": "訂單編號",
+      "toColumn": "訂單編號"
+    },
+    {
+      "from": "事實_購車訂單",
+      "to": "維度_日期",
+      "fromColumn": "下訂日期",
+      "toColumn": "日期"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_客戶",
+      "fromColumn": "客戶編號",
+      "toColumn": "客戶編號"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_車型",
+      "fromColumn": "車型編號",
+      "toColumn": "車型編號"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_渠道",
+      "fromColumn": "獲客渠道編號",
+      "toColumn": "渠道編號"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_門店",
+      "fromColumn": "門店編號",
+      "toColumn": "門店編號"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_購車線索",
+      "fromColumn": "線索編號",
+      "toColumn": "線索編號"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_訂單號",
+      "fromColumn": "訂單編號",
+      "toColumn": "訂單編號"
+    },
+    {
+      "from": "事實_車輛交付",
+      "to": "維度_日期",
+      "fromColumn": "交付日期",
+      "toColumn": "日期"
+    },
+    {
+      "from": "事實_客戶畫像",
+      "to": "維度_客戶",
+      "fromColumn": "客戶編號",
+      "toColumn": "客戶編號"
+    },
+    {
+      "from": "事實_客戶畫像",
+      "to": "維度_車型",
+      "fromColumn": "車型編號",
+      "toColumn": "車型編號"
+    },
+    {
+      "from": "事實_客戶畫像",
+      "to": "維度_渠道",
+      "fromColumn": "獲客渠道編號",
+      "toColumn": "渠道編號"
+    },
+    {
+      "from": "事實_客戶畫像",
+      "to": "維度_門店",
+      "fromColumn": "門店編號",
+      "toColumn": "門店編號"
+    },
+    {
+      "from": "事實_客戶畫像",
+      "to": "維度_購車線索",
+      "fromColumn": "線索編號",
+      "toColumn": "線索編號"
+    },
+    {
+      "from": "事實_客戶畫像",
+      "to": "維度_日期",
+      "fromColumn": "畫像日期",
+      "toColumn": "日期"
+    }
+  ],
+  "modelCounts": {
+    "tables": 17,
+    "measures": 98,
+    "relationships": 32
+  },
+  "all": {
+    "customers": 21000,
+    "mature90": 13404,
+    "orderRate90": 0.17136675619218145,
+    "orders90": 2297
+  },
+  "2025": {
+    "customers": 15424,
+    "mature90": 7828,
+    "orders90": 1349,
+    "orderRate90": 0.17233009708737865,
+    "netOrderRate90": 0.15559529892692897
+  },
+  "sources": [
+    "本地TMDL與唯讀DAX",
+    "線上公開報表六頁截圖",
+    "使用者提供Obsidian文章"
+  ],
+  "representation": "each customer max lead sequence in date context, then intersect visible lead sequences",
+  "queries": {
+    "all": "EVALUATE ROW(\"客戶\",[畫像客戶數],\"成熟\",[滿90天客戶數],\"下訂\",[90天下訂客戶數],\"下訂率\",[90天下訂率])",
+    "2025": "EVALUATE CALCULATETABLE(ROW(\"客戶\",[畫像客戶數],\"成熟\",[滿90天客戶數],\"下訂\",[90天下訂客戶數],\"下訂率\",[90天下訂率]),'維度_日期'[年份]=2025)"
+  },
+  "measureFileSha256": "717720bea6373c133ce7360692e55817cf17f57c6da4f0c85bc7cbf9612ecd45"
+}
